@@ -28,10 +28,17 @@ public class Main {
                 double precioCamion = pd.pedirDecimal("Ingrese el precio del camion");
                 int capacidadCamion = pd.pedirEntero("Ingrese la capacidad de carga maxima del camion");
                 int ejesCamion = pd.pedirEntero("Ingrese el total de ejes del camion");
+                Camion camion1 = new Camion(marcaCamion, modeloCamion, anioCamion, precioCamion, capacidadCamion, ejesCamion);
+                camion1.mostrarInfo();
+                camion1.cargarMercancia();
+                camion1.mostrarCapacidad();
+       
+                break;
 
-
-       break;
+        case 3:
+            System.out.println(Vehiculo.totalVehiculos);
         default:
+            System.out.println("Opcion invalida");
             break;
        }
     } while (menu!=4);
