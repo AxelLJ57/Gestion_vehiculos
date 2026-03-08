@@ -13,6 +13,10 @@ public class Auto extends Vehiculo{
     }
 
     //Metodos
+    @Override
+    public void mostrarInfo(){
+        super.mostrarInfo();
+    }
     public void tocarClaxon(){
         System.out.println("El auto "+getMarca()+" toca el claxon");
     }
