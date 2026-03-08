@@ -12,6 +12,14 @@ public class Auto extends Vehiculo{
         this.tipoCombustible=tipoComustible;
     }
 
+    //Metodos
+    public void tocarClaxon(){
+        System.out.println("El auto "+getMarca()+" toca el claxon");
+    }
+
+    public void mostrarPuertas(){
+        System.out.println(numeroPuertas);
+    }
 
     
 }
