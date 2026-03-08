@@ -30,17 +30,31 @@ public class Vehiculo {
     }
 
     //Setters
-    public void setmarca(String marca){
+    public void setMarca(String marca){
         this.marca=marca;
     }
-    public void setmodelo(String modelo){
+    public void setModelo(String modelo){
         this.modelo=modelo;
     }
-    public void setanio(int anio){
+    public void setAnio(int anio){
         this.anio=anio;
     }
-    public void setprecio(double precio){
+    public void setPrecio(double precio){
         this.precio=precio;
+    }
+
+    //Getters
+    public String getMarca(){
+        return this.marca;
+    }
+    public String getModelo(){
+        return this.modelo;
+    }
+    public int getAnio(){
+        return this.anio;
+    }
+    public double getPrecio(){
+        return this.precio;
     }
 
 }
