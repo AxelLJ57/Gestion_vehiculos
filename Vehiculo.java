@@ -29,4 +29,18 @@ public class Vehiculo {
         System.out.println((precio-(precio*0.10)));
     }
 
+    //Setters
+    public void setmarca(String marca){
+        this.marca=marca;
+    }
+    public void setmodelo(String modelo){
+        this.modelo=modelo;
+    }
+    public void setanio(int anio){
+        this.anio=anio;
+    }
+    public void setprecio(double precio){
+        this.precio=precio;
+    }
+
 }
