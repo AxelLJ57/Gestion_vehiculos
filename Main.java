@@ -32,11 +32,13 @@ public class Main {
                 camion1.mostrarInfo();
                 camion1.cargarMercancia();
                 camion1.mostrarCapacidad();
-       
                 break;
 
         case 3:
             System.out.println(Vehiculo.totalVehiculos);
+            break;
+        case 4:
+            System.out.println("Saliendo...");
         default:
             System.out.println("Opcion invalida");
             break;
