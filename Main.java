@@ -37,7 +37,7 @@ public class Main {
                 break;
 
         case 3:
-            System.out.println(Vehiculo.totalVehiculos);
+            System.out.println("Total de vehiculos"+Vehiculo.totalVehiculos);
             break;
 
         case 4:

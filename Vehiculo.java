@@ -12,7 +12,6 @@ public class Vehiculo {
         this.modelo=modelo;
         this.anio=anio;
         this.precio=precio;
-        this.totalVehiculos=totalVehiculos;
     }
      
     //Métodos
