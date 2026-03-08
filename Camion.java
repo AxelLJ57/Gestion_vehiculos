@@ -8,7 +8,15 @@ public class Camion extends Vehiculo{
     public Camion(String marca, String modelo, int anio, double precio,
          int capacidadCarga, int numeroEjes){
             super(marca, modelo, anio, precio);
+            
             this.capacidadCarga=capacidadCarga;
             this.numeroEjes=numeroEjes;
+         }
+    
+         public void cargarMercancia(){
+            System.out.println("El camion "+getMarca()+" esta cargando mercancia");
+         }
+         public void mostrarCapacidad(){
+            System.out.println(capacidadCarga);
          }
 }
