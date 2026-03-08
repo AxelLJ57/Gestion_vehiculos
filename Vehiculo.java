@@ -3,7 +3,7 @@ public class Vehiculo {
     private String modelo;
     private int anio;
     private double precio;
-    static int totalVehiculos;
+    static int totalVehiculos=0;
 
     public Vehiculo(){}
 

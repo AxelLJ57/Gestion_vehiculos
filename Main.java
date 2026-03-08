@@ -19,6 +19,7 @@ public class Main {
                 auto1.mostrarInfo();
                 auto1.tocarClaxon();
                 auto1.mostrarPuertas();
+                Vehiculo.totalVehiculos++;
             break;
 
         case 2:
@@ -32,15 +33,18 @@ public class Main {
                 camion1.mostrarInfo();
                 camion1.cargarMercancia();
                 camion1.mostrarCapacidad();
+                Vehiculo.totalVehiculos++;
                 break;
 
         case 3:
             System.out.println(Vehiculo.totalVehiculos);
             break;
+
         case 4:
             System.out.println("Saliendo...");
+            break;
+
         default:
-            System.out.println("Opcion invalida");
             break;
        }
     } while (menu!=4);

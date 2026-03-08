@@ -16,12 +16,13 @@ public class Camion extends Vehiculo{
          @Override 
          public void mostrarInfo(){
             super.mostrarInfo();
+            System.out.println("Total de ejes: "+numeroEjes);
          }
     
          public void cargarMercancia(){
             System.out.println("El camion "+getMarca()+" esta cargando mercancia");
          }
          public void mostrarCapacidad(){
-            System.out.println(capacidadCarga);
+            System.out.println("Capaciadad de carga: "+capacidadCarga);
          }
 }

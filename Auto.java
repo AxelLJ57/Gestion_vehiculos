@@ -16,13 +16,14 @@ public class Auto extends Vehiculo{
     @Override
     public void mostrarInfo(){
         super.mostrarInfo();
+        System.out.println("Tipo de combustible "+tipoCombustible);
     }
     public void tocarClaxon(){
         System.out.println("El auto "+getMarca()+" toca el claxon");
     }
 
     public void mostrarPuertas(){
-        System.out.println(numeroPuertas);
+        System.out.println("Numero de puertas "+numeroPuertas);
     }
 
     
